@@ -12,4 +12,3 @@ Initial experiments showed that the classical optimization approach performed co
 
 **Author:** Vinit Gupta | BS–MS Student, IISER Pune
 
-**Repository:** https://github.com/Vini-quan-to/quantum-risk
